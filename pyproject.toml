@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robotics-simulation-platform"
+version = "1.0.0"
+description = "Dependency-free 2-D wheeled robot simulation platform"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar — AI Engineer" }]
+dependencies = []
+
+[project.scripts]
+robotics-sim = "robotics_sim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
