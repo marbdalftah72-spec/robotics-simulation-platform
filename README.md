@@ -12,7 +12,7 @@ Only the Python standard library is used (Python 3.10+).
 ## Quick start
 
 ```bash
-cd project26-robotics-simulation-platform
+cd robotics-simulation-platform
 PYTHONPATH=src python3 -m robotics_sim scenarios
 PYTHONPATH=src python3 -m robotics_sim run --scenario warehouse --steps 300
 PYTHONPATH=src python3 -m robotics_sim plan --scenario corridor
@@ -92,4 +92,4 @@ MIT — see `LICENSE`.
 
 ![Robotics Simulation Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=robotics-simulation-platform&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
